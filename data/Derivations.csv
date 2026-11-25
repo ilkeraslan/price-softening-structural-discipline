@@ -1,0 +1,30 @@
+"Derived statistics: every number in the manuscript that is CALCULATED rather than transcribed from a source, computed here by live formula over its inputs."
+Transcribed source values remain values by design; each carries its source and URL on its own sheet. Column D holds the formula; column E states where the result appears in the manuscript.
+
+Block,Statistic,Inputs (cell refs or literals),Value (live formula),Manuscript location
+Cat bond,Avg expected loss 2022 (unweighted mean of quarters),CatBond_Quarterly!C24:C27,2.33,"Table 5; Sections 3.5, 4.5"
+Cat bond,Avg expected loss 2023 (unweighted mean of quarters),CatBond_Quarterly!C28:C31,1.84,"Table 5; Sections 3.5, 4.5"
+Cat bond,Avg expected loss 2024 (unweighted mean of quarters),CatBond_Quarterly!C32:C35,2.21,"Table 5; Sections 3.5, 4.5"
+Cat bond,Avg expected loss 2025 (unweighted mean of quarters),CatBond_Quarterly!C36:C39,2.49,"Table 5; Sections 3.5, 4.5"
+Cat bond,Avg expected loss H1 2026 (unweighted mean of quarters),CatBond_Quarterly!C40:C41,2.81,"Table 5; Sections 3.5, 4.5"
+Cat bond,Avg multiple 2022 (unweighted mean of quarters),CatBond_Quarterly!B24:B27,3.85,Table 5; Section 4.4
+Cat bond,Avg multiple 2023 (unweighted mean of quarters),CatBond_Quarterly!B28:B31,5.22,Table 5; Section 4.4
+Cat bond,Avg multiple 2024 (unweighted mean of quarters),CatBond_Quarterly!B32:B35,4.18,Table 5; Section 4.4
+Cat bond,Avg multiple 2025 (unweighted mean of quarters),CatBond_Quarterly!B36:B39,2.99,Table 5; Section 4.4
+Cat bond,Avg multiple H1 2026 (unweighted mean of quarters),CatBond_Quarterly!B40:B41,2.45,Table 5; Section 4.4
+Cat bond,Expected loss: H1 2026 vs 2023 trough (%),rows 6 and 9 of this sheet,53,"Section 4.5 (""53 per cent above its 2023 trough"")"
+Cat bond,Expected loss: H1 2026 vs 2022 mean (%),rows 5 and 9 of this sheet,21,"Sections 3.5, 4.5 (""21 per cent above its 2022 mean"")"
+Index chain,"Guy Carpenter nominal index, Jan 2022 = 100",base,100,"Figure 2, panel (a)"
+Index chain,"Howden Re risk-adjusted index, Jan 2022 = 100",base,100,"Figure 2, panel (a)"
+Index chain,"Guy Carpenter nominal index, Jan 2023",prior row x (1+0.275),127.5,"Figure 2, panel (a)"
+Index chain,"Howden Re risk-adjusted index, Jan 2023",prior row x (1+0.370),137,"Figure 2, panel (a)"
+Index chain,"Guy Carpenter nominal index, Jan 2024",prior row x (1+0.054),134.39,"Figure 2, panel (a)"
+Index chain,"Howden Re risk-adjusted index, Jan 2024",prior row x (1+0.030),141.11,"Figure 2, panel (a)"
+Index chain,"Guy Carpenter nominal index, Jan 2025",prior row x (1-0.066),125.52,"Figure 2, panel (a)"
+Index chain,"Howden Re risk-adjusted index, Jan 2025",prior row x (1-0.080),129.82,"Figure 2, panel (a)"
+Index chain,"Guy Carpenter nominal index, Jan 2026",prior row x (1-0.120),110.46,"Figure 2, panel (a)"
+Index chain,"Howden Re risk-adjusted index, Jan 2026",prior row x (1-0.147),110.74,"Figure 2, panel (a)"
+Index chain,"Risk-quantity term (nominal/risk-adjusted x 100), Jan 2023",the two index rows above,93.1,"Figure 2, panel (b); Section 3.5"
+Index chain,"Risk-quantity term (nominal/risk-adjusted x 100), Jan 2024",the two index rows above,95.2,"Figure 2, panel (b); Section 3.5"
+Index chain,"Risk-quantity term (nominal/risk-adjusted x 100), Jan 2025",the two index rows above,96.7,"Figure 2, panel (b); Section 3.5"
+Index chain,"Risk-quantity term (nominal/risk-adjusted x 100), Jan 2026",the two index rows above,99.7,"Figure 2, panel (b); Section 3.5"

@@ -1,0 +1,46 @@
+"Market indices, capital estimates, loss reconciliation and profitability markers"
+Accessed 13 September 2026. Source keys resolve in the Sources sheet.
+
+Guy Carpenter Global Property Catastrophe Rate-on-Line Index (January renewals)
+Renewal,Change,Notes (verbatim where quoted),Source key
+Jan 2023,+27.5%,"'6th consecutive year of increases, representing a cumulative total increase of ~65%'; 'primarily driven by pricing and attachment point adjustments in the US and Europe'; US index +31.3%; Continental Europe ~+30%",GC-2023a; GC-2023b
+Jan 2024,+5.4% (index peak),"US +5.25%; Europe +7.6%; 'outcomes were affected by regional loss activity, structure adjustments and ongoing scrutiny of pricing adequacy'",GC-2024a
+Jan 2025,-6.6%,Mid-year 2025: -8.1% year to date,ART-GLROL; GC-0125
+Jan 2026,-12%,US -12%; Europe -15%; APAC -12%; '19% below 2024 peak but 38% above 2017 soft market low',GC-2026a; RN-1225
+Mid-year 2026,-16% year to date,'the biggest annual decline since the late 1990's'; 23% below 2024 peak; ~32% above 2017 low; US largest annual decline since 2014,ART-GLROL; IJ-0726
+Howden Re risk-adjusted (comparison),1.1.2023: +37%; 1.1.2025: n/a; 1.1.2026: -14.7% ('largest year-on-year reduction since 2014'); retro -12.5% to -21%,Risk-adjusted measure exceeds nominal RoL movement in both directions where attachment change accompanies price change,HOW-2023; HOW-2026
+
+Reinsurance capital (Aon estimates)
+As of,Total reinsurance capital,Alternative capital,Source (report / coverage),Source key
+YE2018,$585bn,$97bn,Aon via Artemis,ART-ALT18
+2019-2022,—,$91-97bn (flat; trapped-collateral era),Aon via Artemis (Q2 2020: 'flat at $91bn'; 'returns to previous record level of $97bn'),ART-ALT20
+YE2023,$670bn (+17%),~$108bn,Aon RMD April 2024 via Reinsurance News,RN-CAP23
+YE2024,$715bn,$115bn,Aon RMD (per April 2026 comparison),ART-AON26
+30 Jun 2025,$735bn,"$121bn (record; Aon Securities ILS Annual Report, Sep 2025)",Aon; Aon Securities,AON-ILS25; MN-25
+30 Sep 2025,$760bn,$124bn,Aon RMD January 2026,ART-1225A
+31 Dec 2025,$785bn (record),$136bn (+18% in 2025; +$21bn),Aon RMD April 2026,ART-AON26; AON-0426
+31 Mar 2026,$790bn (record),$141bn ('the sole driver of growth'; +52% since end-2022),Aon RMD Midyear 2026,RN-0726; ART-AON141
+Definitional contrast,Guy Carpenter/AM Best 'dedicated reinsurance capital': $607bn at YE2024 (+6.9%); +9% in 2025,Different perimeter from Aon's 'total reinsurance capital' — both series reported; paper uses Aon consistently and notes the contrast,—,GC-DEC24; GC-JAN26
+
+Insured natural-catastrophe losses (reconciliation across vendors)
+Year,Munich Re (overall / insured),Swiss Re (insured),Gallagher Re (insured; US share),Notes,Source key
+2023,$250bn / $95bn (NA insured $67bn = ~71%),$108bn,$123bn,"Vendor perimeters differ (perils, LAE, NFIP treatment)",MR-24; SR-SIG24; GRNC-23
+2024,$320bn / $140bn (NA insured $108bn = ~77%),$137bn,$154bn (US 76%),Munich Re 2026 factsheet restates 2024 as $368bn/$147bn inflation-adjusted,MR-25; SR-SIG25; GRNC-24
+2025,$224bn / $108bn vs 10-yr avg $107bn (Americas insured $93bn = ~86%),$107bn ('92% of insured losses' from secondary perils),$129bn (US 78% = $100bn),LA wildfires: $53bn overall / ~$40bn insured (Munich Re) — 'most expensive wildfire disaster to date',MR-26; SR-26; GRNC-25
+
+Reinsurer profitability markers
+Metric,Value,Source,Source key
+"Global reinsurers' ROE, 2023",~22%,"AM Best special report, 31 Oct 2024",AMB-ROE
+Europe's big four: avg combined ratio,"85% (2024) -> 79.8% (2025); avg ROE 17.1% (2023) -> 19.6% (2025, record)","Fitch via Reinsurance News, 20 Mar 2026",FIT-BIG4
+Sector outlook,"Fitch revised global reinsurance outlook to 'deteriorating', 3 Sep 2025, citing rising competition",Fitch via Insurance Journal,FIT-0925B
+"Reinsured share of global cat losses, 2024",14% vs pre-2023 average of 20% (Guy Carpenter),"Insurance Journal, 30 Dec 2024",IJ-1224
+Q1 2026 reinsurer ROE,14.1% (above cost of capital),Aon RMD Midyear 2026 via Reinsurance News,RN-0726
+
+September 2026 Rendez-Vous observations (forward-looking; not coded)
+Observation,Value,Source,Source key
+"Total reinsurance capital, mid-2026 (Aon perimeter: global reinsurer capital)",Record USD 800bn total; USD 144.5bn alternative capital,"Aon, Snapshot Guide to the Reinsurance Renewal, via Reinsurance News, 4 Sep 2026",AON-0926
+"Total dedicated reinsurance capital, mid-2026 (Gallagher Re perimeter)",USD 688bn total (+5% in H1 2026); traditional USD 541bn; non-life alternative USD 147bn,"Gallagher Re, Reinsurance Market Report HY 2026, Sep 2026",GAL-HY26
+"Dedicated reinsurance capital, year-end 2026 forecast (Marsh Re / AM Best perimeter)","USD 705bn forecast for year-end 2026, from USD 663bn at end-2025; third-party capital USD 130bn (forecast)","Marsh Re release, 1 Sep 2026; Reinsurance News, 10 Aug 2026",MAR-0926; RN-0810
+Perimeter note,"The three capital figures differ by definition (total reinsurer capital vs dedicated reinsurance capital; mid-year actual vs year-end forecast) and are recorded side by side, not reconciled (protocol item 5).",—,—
+Expected 1 January 2027 property-catastrophe risk-adjusted pricing,Consensus expectation reported at the Rendez-Vous of roughly -10%; KBW expected actual outcomes to be weaker than Monte Carlo expectations; S&P: reductions 'could match those seen in 2026'. No agency published a numerical range.,"KBW via Artemis, 11 Sep 2026; S&P via Artemis, 6 Sep 2026",KBW-0926; SP-0926
+Global reinsurance sector outlooks for 2027,AM Best: Stable (maintained); Moody's: Stable (maintained); S&P: Stable (maintained); Fitch: Deteriorating (maintained; second consecutive year),"AM Best via Artemis, 1 Sep 2026; Moody's and Fitch via Artemis, 4 Sep 2026; S&P via Artemis, 6 Sep 2026",AMB-0926; MOO-OUT27; FIT-OUT27; SP-0926

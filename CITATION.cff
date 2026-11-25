@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper below."
+title: "Data for: Price softening, structural discipline: The reinsurance underwriting cycle after alternative capital"
+type: dataset
+authors:
+  - family-names: Aslan
+    given-names: Ilker
+    orcid: "https://orcid.org/0000-0001-9241-9420"
+    affiliation: "Kalaidos University of Applied Sciences"
+license: CC-BY-4.0
+repository-code: "https://github.com/ilkeraslan/price-softening-structural-discipline"
+keywords:
+  - reinsurance
+  - underwriting cycle
+  - alternative capital
+  - catastrophe bonds
+  - attachment points
+preferred-citation:
+  type: report
+  title: "Price softening, structural discipline: The reinsurance underwriting cycle after alternative capital"
+  authors:
+    - family-names: Aslan
+      given-names: Ilker
+      orcid: "https://orcid.org/0000-0001-9241-9420"
+      affiliation: "Kalaidos University of Applied Sciences"
+  institution:
+    name: "Kalaidos University of Applied Sciences"
+  year: 2026
+  url: "https://ilkeraslan.github.io/papers/price-softening-structural-discipline.html"

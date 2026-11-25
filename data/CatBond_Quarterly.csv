@@ -1,0 +1,50 @@
+"Catastrophe bond market: quarterly price and structure metrics, Q1 2017 - Q2 2026"
+"Compiled from the 38 Artemis quarterly Catastrophe Bond & ILS Market Reports (index: artemis.bm/catastrophe-bond-ils-market-reports). Every value is body text from a report, or arithmetic on body text. Basis notes below the table."
+Quarter,Avg multiple (price),Avg expected loss % (structure),Avg coupon %,Spread above EL %,Basis,Source (Artemis quarterly report unless noted)
+Q1 2017,2.09,not reported,not reported,not reported,text,Q1 2017 report
+Q2 2017,1.99,not reported,not reported,not reported,text,Q2 2017 report
+Q3 2017,1.65,not reported,not reported,not reported,text (later report),"Artemis, 17 Oct 2023"
+Q4 2017,1.67,not reported,not reported,not reported,text,Q4 2017 report
+Q1 2018,2.1,not reported,not reported,not reported,text,Q1 2018 report
+Q2 2018,1.96,not reported,not reported,not reported,text,Q2 2018 report
+Q3 2018,2.34,not reported,not reported,not reported,text,Q3 2018 report
+Q4 2018,1.82,not reported,not reported,not reported,text,Q4 2018 report
+Q1 2019,3.65,not reported,not reported,not reported,text (qualified sample),Q1 2019 report
+Q2 2019,2.64,not reported,not reported,not reported,text,Q2 2019 report
+Q3 2019,NOT FOUND,not reported,not reported,not reported,—,Q3 2019 report (silent)
+Q4 2019,1.97,not reported,not reported,not reported,text,Q4 2019 report
+Q1 2020,2.89,not reported,not reported,not reported,text,Q1 2020 report
+Q2 2020,2.89,not reported,not reported,not reported,text (later report),Q2 2021 report
+Q3 2020,> 3.7 (bound only),not reported,not reported,not reported,bound — excluded from means,Q3 2021 report
+Q4 2020,NOT FOUND,not reported,not reported,not reported,—,Q4 2020 report (silent)
+Q1 2021,2.54,not reported,not reported,not reported,text,Q1 2021 report
+Q2 2021,2.28,not reported,not reported,not reported,text,Q2 2021 report
+Q3 2021,2.05,3.04,6.23,3.19,mult text; EL & coupon derived,Q3 2021 report; Q4 2025 report
+Q4 2021,NOT FOUND,not reported,not reported,not reported,—,Q4 2021 report (silent on quarter)
+Q1 2022,2.64,3.33,8.8,5.47,mult text; EL derived,Q1 2022 report; Q1 2023 report
+Q2 2022,3.56,2.24,7.99,5.91,mult & spread text; EL derived,Q2 2022 report; Q2 2023 report
+Q3 2022,4.26,1.82,7.75,5.93,mult & coupon text (later); EL derived,Q3 2023 report
+Q4 2022,4.93,1.94,9.56,7.62,all text,Q4 2022 report; Q4 2023 report
+Q1 2023,5.52,2.08,11.49,9.41,all text,Q1 2023 report
+Q2 2023,4.82,1.56,7.52,5.96,"mult, EL, coupon text",Q2 2023 report
+Q3 2023,6.87,1.22,8.38,7.16,all text,Q3 2023 report
+Q4 2023,3.68,2.5,9.2,6.7,all text,Q4 2023 report
+Q1 2024,4.1,2.07,8.49,6.42,all text,Q1 2024 report
+Q2 2024,4.12,2.33,9.59,7.26,mult & spread text; EL derived,Q2 2024 report
+Q3 2024,5.71,1.62,9.25,7.63,mult & spread text (n = 2 deals — treat with caution); EL derived,Q3 2024 report
+Q4 2024,2.78,2.81,7.82,5.01,all text,Q4 2024 report
+Q1 2025,3.54,2,7.07,5.07,all text,Q1 2025 report
+Q2 2025,3.14,2.3,7.23,4.93,"mult, EL, spread text; coupon later report",Q2 2025 report; Q3 2025 report
+Q3 2025,2.84,2.88,8.19,5.31,all text,Q3 2025 report
+Q4 2025,2.44,2.78,6.78,4,mult & spread text; EL derived,Q4 2025 report
+Q1 2026,2.61,2.73,7.12,4.39,all text,Q1 2026 report
+Q2 2026,2.29,2.89,6.63,3.74,"mult, coupon, spread text; EL derived",Q2 2026 report
+
+NOTES ON THE SERIES
+"Identity used throughout: coupon / expected loss = multiple; coupon - expected loss = spread above EL. It holds exactly in every quarter where the publisher reports all three, and is the basis of every 'derived' cell."
+Publisher terminology: 'average spread of issuance' = the coupon; 'average spread above expected loss' = coupon minus EL; 'average multiple' / 'multiple-at-market' = coupon divided by EL.
+"Reports for 2017 through 2021 do not state a quarterly average expected loss or coupon at all — only distribution buckets. This is a hard limit of the source, not a gap in searching."
+No value in this sheet is read off a chart. One chart extraction was attempted and discarded after it contradicted body text. Nothing is interpolated.
+"ANNUAL MEANS of these quarterly values (unweighted): multiple 2022 3.85, 2023 5.22, 2024 4.18, 2025 2.99, 2026 H1 2.45; expected loss 2022 2.33, 2023 1.84, 2024 2.21, 2025 2.49, 2026 H1 2.81."
+"CAUTION ON BASIS: the publisher's own full-year figures are issuance-weighted and differ materially from unweighted quarterly means — for the multiple, 3.38 vs 3.85 (2022), 4.54 vs 5.22 (2023), 3.71 vs 4.18 (2024). The two bases must not be compared with each other. Manuscript Table 5 flags every cell with its basis, and the text draws no inference across the boundary."
+"The derived expected-loss values for Q3 2021 (3.04) and Q1 2022 (3.33) sit above the publisher's issuance-weighted FY2021 figure of 2.44, and should be treated with corresponding caution as pre-reset benchmarks."
